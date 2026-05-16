@@ -1,0 +1,15 @@
+Feature,Importance
+location_Mumbai,0.35238433
+area,0.30485743
+location_Nagpur,0.13586259
+location_Nashik,0.12215627
+location_Hyderabad,0.028556889
+property_score,0.028043121
+location_Pune,0.01211402
+furnishing_Unfurnished,0.0046166093
+furnishing_Semi-Furnished,0.0042390027
+bedrooms,0.0021580236
+total_rooms,0.0020828391
+parking,0.0014420524
+age,0.00081740954
+bathrooms,0.000669379
